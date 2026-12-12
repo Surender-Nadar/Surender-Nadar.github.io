@@ -210,7 +210,7 @@ if (!reduce) setInterval(() => { ri = (ri + 1) % R.length; rot.style.opacity = 0
 // achievements, periodic table, dish roulette
 document.querySelectorAll(".ach").forEach(b => b.onclick = () => { const r = b.getBoundingClientRect(); say("🏆 Achievement unlocked: " + b.textContent); bats(8, r.left + r.width / 2, r.top, "🏆"); });
 (() => {
-const D = ["🍚 Idli Sambar", "🍩 Medu Vada", "🥞 Masala Dosa", "🥞 Ghee Podi Dosa", "🥥 Appam with Stew", "🥡 Chicken Triple Rice", "🍜 Chicken Schezwan Noodles", "🥟 Chicken Momos", "🍲 Hot Pot Rice", "🍔 Gourmet Burger", "🥪 Grilled Sandwich", "🧀 Mac and Cheese", "🍄 Creamy Mushroom Soup", "🥐 French Croissant Sandwich", "🧅 French Onion Soup", "🍕 Wood-fired Pizza", "🍝 Alfredo Pasta", "🍄 Mushroom Risotto", "🥙 Chicken Shawarma", "🧆 Lebanese Mezze Platter", "🌮 Mexican Tacos", "🌯 Loaded Burrito Bowl", "🧀 Cheesy Quesadilla"];  const pick = document.getElementById("pick"), cnt = document.getElementById("dcount"); let n = 0, busy = false;
+const D = ["🍚 Idli Sambar", "🍚 Chicken Biryani", "🍩 Medu Vada", "🥞 Masala Dosa", "🥞 Ghee Podi Dosa", "🥥 Appam with Stew", "🥡 Chicken Triple Rice", "🍜 Chicken Schezwan Noodles", "🥟 Chicken Momos", "🍲 Hot Pot Rice", "🍔 Gourmet Burger", "🥪 Grilled Sandwich", "🧀 Mac and Cheese", "🍄 Creamy Mushroom Soup", "🥐 French Croissant Sandwich", "🧅 French Onion Soup", "🍕 Wood-fired Pizza", "🍝 Alfredo Pasta", "🍄 Mushroom Risotto", "🥙 Chicken Shawarma", "🧆 Lebanese Mezze Platter", "🌮 Mexican Tacos", "🌯 Loaded Burrito Bowl", "🧀 Cheesy Quesadilla"];  const pick = document.getElementById("pick"), cnt = document.getElementById("dcount"); let n = 0, busy = false;
   const r = () => D[Math.random() * D.length | 0];
   document.getElementById("spin").onclick = () => {
     if (busy) return; n++; busy = true; let t = 0;
